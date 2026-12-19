@@ -1,7 +1,0 @@
-<?xml version='1.0' encoding='utf-8'?>
-<resources>
-    <string name="app_name">Van Vasundhara Society</string>
-    <string name="title_activity_main">Van Vasundhara Society</string>
-    <string name="package_name">in.vanvasundhara.society</string>
-    <string name="custom_url_scheme">in.vanvasundhara.society</string>
-</resources>
